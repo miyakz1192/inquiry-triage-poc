@@ -10,3 +10,5 @@ dev = ["pytest>=8"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
+# testcase ごとの property（要件タグ）を JUnit XML に出すため xunit1 にする
+junit_family = "xunit1"
