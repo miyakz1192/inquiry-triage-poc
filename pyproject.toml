@@ -1,0 +1,12 @@
+[project]
+name = "inquiry-triage-poc"
+version = "0.1.0"
+description = "問い合わせ受付・振り分け（要求管理 PoC の題材）"
+requires-python = ">=3.10"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
