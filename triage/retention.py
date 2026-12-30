@@ -8,6 +8,11 @@ import datetime as dt
 RETENTION_DAYS = 365
 
 
+def days_since(received_on: dt.date, today: dt.date) -> int:
+    """受付日から何日たったか。"""
+    return (today - received_on).days
+
+
 def is_expired(received_on: dt.date, today: dt.date) -> bool:
     """受付日から保存期間を過ぎていれば True。過ぎたものは削除の対象になる。"""
-    return (today - received_on).days > RETENTION_DAYS
+    return days_since(received_on, today) > RETENTION_DAYS
